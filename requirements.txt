@@ -3,3 +3,6 @@ scikit-learn
 joblib
 numpy
 pandas
+kaggle
+seaborn
+matplotlib
